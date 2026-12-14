@@ -1,0 +1,81 @@
+@SauravTomer26 ➜ /workspaces/docker-repo (main) $ history
+    1  pwd
+    2  mkdir Assignment-1
+    3  ls
+    4  cd Assignment-1/
+    5  ls
+    6  docker -v
+    7  docker images
+    8  docker ps
+    9  docker ps -a
+   10  docker pull nginx:latest
+   11  docker images
+   12  docker run -d --name SauravContainer-1 -p 26:80 de707b1306d4
+   13  docker ps
+   14  docker ps -a
+   15  docker exec -it de707b1306d4 bash
+   16  docker exec -it f9fb9270be2d bash
+   17  docker images
+   18  docker ps
+   19  docker ps -a
+   20  docker exec -it f9fb9270be2d bash
+   21  docker ps
+   22  docker cp sorry.html f9fb9270be2d:/usr/share/nginx/html/
+   23  docker exec -it f9fb9270be2d bash
+   24  docker ps
+   25  docker cp index.html f9fb9270be2d:/usr/share/nginx/html/
+   26  docker exec -it f9fb9270be2d bash
+   27  docker ps -a
+   28  clear
+   29  history
+   30  clear
+   31  docker images
+   32  docker ps
+   33  docker ps -a
+   34  docker pull linuxserver/firefox:latest
+   35  docker images
+   36  docker run -d -p 50:3000 --name FirefoxContainer-2 e4db95554e52
+   37  docker images
+   38  docker ps
+   39  docker ps -a
+   40  docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' f9fb9270be2d
+   41  docker inspect --help
+   42  docker ps -a
+   43  docker images
+   44  docker run -d --name NginxContainer-3 -p 51:80 de707b1306d4
+   45  docker ps -a
+   46  docker ps
+   47  clear
+   48  history
+   49  clear
+   50  docker build --help
+   51  docke build -t MyCustomImage:01 
+   52  docker build -t MyCustomImage:01 .
+   53  docker build -t mycustomimage:01 .
+   54  docker images
+   55  pwd
+   56  cd ..
+   57  ls
+   58  docker build -t mycustomimage:01 .
+   59  docker images
+   60  docker run -d -p 420:80 --name DockerContainer-4 b245546d0668
+   61  docker images
+   62  docker ps
+   63  docker rm 5248e553d0da
+   64* docker stop 5
+   65  docker rm 5248e553d0da
+   66  docker ps
+   67  docker ps -a
+   68  docker rm -f 8652f066a3d5
+   69  docker ps -a
+   70  docker rm -f b7661109c547
+   71  docker rm -f f9fb9270be2d
+   72  docker ps -a
+   73  docker images
+   74  docker rmi e4db95554e52
+   75  docker rmi b245546d0668
+   76  docker rmi de707b1306d4
+   77  docker images
+   78  clear
+   79  history
+@SauravTomer26 ➜ /workspaces/docker-repo (main) $ de707b1306d4
